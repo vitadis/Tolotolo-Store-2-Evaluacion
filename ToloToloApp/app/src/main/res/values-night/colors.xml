@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores Principales (Modo Oscuro) -->
+    <color name="color_primary">#D0BCFF</color>
+    <color name="color_on_primary">#381E72</color>
+    <color name="color_primary_container">#4F378B</color>
+    <color name="color_on_primary_container">#EADDFF</color>
+
+    <!-- Colores Secundarios -->
+    <color name="color_secondary">#CCC2DC</color>
+    <color name="color_on_secondary">#332D41</color>
+    <color name="color_secondary_container">#4A4458</color>
+    <color name="color_on_secondary_container">#E8DEF8</color>
+
+    <!-- Fondos y Superficies -->
+    <color name="color_background">#141218</color>
+    <color name="color_surface">#211F26</color>
+    <color name="color_surface_variant">#49454F</color>
+    <color name="color_surface_elevated">#2B2930</color>
+
+    <!-- Tipografía e Iconos -->
+    <color name="color_on_surface">#E6E0E9</color>
+    <color name="color_on_surface_variant">#CAC4D0</color>
+    <color name="color_outline">#938F99</color>
+    <color name="color_outline_variant">#49454F</color>
+
+    <!-- Estados -->
+    <color name="color_error">#F2B8B5</color>
+    <color name="color_on_error">#601410</color>
+
+    <!-- Paleta del Logo (Adaptada a Púrpura Real Dark) -->
+    <color name="logo_bg">#110424</color>
+    <color name="logo_arrow_start">#26A8FF</color>
+    <color name="logo_arrow_mid">#8B5CF6</color>
+    <color name="logo_arrow_end">@color/color_primary</color>
+    <color name="logo_glow_start">#3526A8FF</color>
+    <color name="logo_glow_end">#35D0BCFF</color>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:title="@string/menu_home" />
+
+    <item
+        android:id="@+id/downloadsFragment"
+        android:title="@string/menu_downloads" />
+
+    <item
+        android:id="@+id/healthControlFragment"
+        android:title="@string/menu_health_control" />
+
+    <item
+        android:id="@+id/settingsFragment"
+        android:title="@string/menu_settings" />
+
+</menu>

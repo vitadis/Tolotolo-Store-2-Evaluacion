@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Colores Principales (Modo Claro) -->
+    <color name="color_primary">#6750A4</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_primary_container">#EADDFF</color>
+    <color name="color_on_primary_container">#21005D</color>
+
+    <!-- Colores Secundarios -->
+    <color name="color_secondary">#625B71</color>
+    <color name="color_on_secondary">#FFFFFF</color>
+    <color name="color_secondary_container">#E8DEF8</color>
+    <color name="color_on_secondary_container">#1D192B</color>
+
+    <!-- Fondos y Superficies -->
+    <color name="color_background">#FEF7FF</color>
+    <color name="color_surface">#F3EDF7</color>
+    <color name="color_surface_variant">#E7E0EC</color>
+    <color name="color_surface_elevated">#ECE6F0</color>
+
+    <!-- Tipografía e Iconos -->
+    <color name="color_on_surface">#1D1B20</color>
+    <color name="color_on_surface_variant">#49454F</color>
+    <color name="color_outline">#79747E</color>
+    <color name="color_outline_variant">#CAC4D0</color>
+
+    <!-- Estados -->
+    <color name="color_error">#B3261E</color>
+    <color name="color_on_error">#FFFFFF</color>
+
+</resources>

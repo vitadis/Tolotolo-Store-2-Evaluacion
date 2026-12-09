@@ -1,0 +1,27 @@
+<resources>
+    <string name="cd_options">Options</string>
+
+    <!-- My Games Section -->
+    <string name="section_my_games">My games</string>
+    <string name="games_installed_count">%1$d installed</string>
+
+    <!-- Stats Section -->
+    <string name="section_activity_summary">Activity summary</string>
+    <string name="stat_weekly_time">Time this week</string>
+    <string name="stat_most_played">Most played</string>
+    <string name="stat_game_time_played">%1$s played</string>
+
+    <!-- Quick Actions Section -->
+    <string name="section_quick_actions">Quick actions</string>
+    <string name="btn_downloads_text">Downloads\nBrowse catalog by categories and install</string>
+    <string name="btn_health_text">Health Control\nMonitor usage time and set limits</string>
+    <string name="btn_settings_text">Settings\nCustomize theme, language, notifications and account</string>
+
+    <!-- Menu Options -->
+    <string name="menu_downloads">Downloads</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_health_control">Health Control</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_toggle_theme">Switch theme (Light / Dark)</string>
+    <string name="menu_refresh_games">Refresh game list</string>
+</resources>
